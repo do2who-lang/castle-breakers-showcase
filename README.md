@@ -6,6 +6,14 @@ Public launch page for **Castle Breakers**, the Android rolling-fortress siege g
 - **Google Play:** https://play.google.com/store/apps/details?id=com.ssimran.castlebreakers
 - **Privacy policy:** https://do2who-lang.github.io/castle-breakers-privacy/
 
+## Live launch channels
+
+- **X:** [@CastleBreakersX](https://x.com/CastleBreakersX) — official account with app icon, bio, website and a pinned-ready launch post with the 18-second reel: https://x.com/CastleBreakersX/status/2136571778981843205
+- **Product Hunt:** [Castle Breakers](https://www.producthunt.com/products/castle-breakers?launch=castle-breakers) — maker profile, four gallery images, Games category, Free pricing, maker first comment and launch scheduled for **December 29, 2026 at 12:01 AM PST**.
+- **IndieDB:** [do2who](https://www.indiedb.com/members/do2who) — official developer profile created via Google. Game submission unlocks after the confirmation email sent to the developer's Gmail is opened.
+- **Search indexing:** IndexNow accepted https://do2who-lang.github.io/castle-breakers-showcase/ (HTTP 202).
+- **Reddit:** intentionally not link-posted from `u/DispectWolf`: its public karma is 1 post / 26 comment karma. r/playmygame explicitly warns that first-time game links from low-karma accounts are commonly shadowbanned, and r/AndroidGaming requires 50 community karma plus a month of active participation. Build genuine participation first; do not link-drop.
+
 ## What is here
 
 - A responsive, dependency-free landing page with store-accurate game copy, feature highlights, a screenshot gallery and FAQ.
