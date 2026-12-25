@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://do2who-lang.github.io/castle-breakers-showcase/sitemap.xml

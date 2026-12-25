@@ -1,0 +1,12 @@
+{
+  "name": "Castle Breakers — Rolling Fortress Siege",
+  "short_name": "Castle Breakers",
+  "description": "Official promotional site for Castle Breakers, a tactical rolling-fortress siege game for Android.",
+  "start_url": "/castle-breakers-showcase/",
+  "display": "standalone",
+  "background_color": "#07101f",
+  "theme_color": "#08101f",
+  "icons": [
+    { "src": "assets/images/icon-256.png", "sizes": "256x256", "type": "image/png", "purpose": "any" }
+  ]
+}
